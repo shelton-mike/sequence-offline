@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://c0bm4lx6h2stp"]
+
+[ext_resource type="Script" uid="uid://dmar0bdtc72ah" path="res://BoardUI.gd" id="1_xrvgy"]
+
+[node name="GameBoard" type="Control" unique_id=1883188762]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xrvgy")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1310818945]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1519523544]
+layout_mode = 2
+
+[node name="TopBar" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1525164498]
+layout_mode = 2
+
+[node name="TurnLabel" type="Label" parent="MarginContainer/VBoxContainer/TopBar" unique_id=65033392]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ScoreLabel" type="Label" parent="MarginContainer/VBoxContainer/TopBar" unique_id=729887082]
+layout_mode = 2
+
+[node name="BoardViewport" type="Control" parent="MarginContainer/VBoxContainer" unique_id=1538793304]
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BoardGrid" type="GridContainer" parent="MarginContainer/VBoxContainer/BoardViewport" unique_id=1723441999]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+columns = 10
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=642200075]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="SwapButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1773708476]
+visible = false
+layout_mode = 2
+text = "Swap Dead Card"
+
+[node name="HandContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=277802650]
+custom_minimum_size = Vector2(0, 95)
+layout_mode = 2
+alignment = 1
+
+[node name="ReconnectOverlay" type="PanelContainer" parent="." unique_id=1559993208]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="ReconnectOverlay" unique_id=192478864]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ReconnectOverlay/CenterContainer" unique_id=1202638147]
+layout_mode = 2
+
+[node name="ReconnectLabel" type="Label" parent="ReconnectOverlay/CenterContainer/VBoxContainer" unique_id=1936913783]
+layout_mode = 2
+text = "Reconnecting..."
+
+[node name="LeaveButton" type="Button" parent="ReconnectOverlay/CenterContainer/VBoxContainer" unique_id=1880647699]
+layout_mode = 2
+text = "Leave Match"

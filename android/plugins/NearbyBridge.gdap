@@ -1,0 +1,7 @@
+[config]
+name="NearbyBridge"
+binary_type="local"
+binary="NearbyBridge-release.aar"
+
+[dependencies]
+remote=["com.google.android.gms:play-services-nearby:19.3.0"]

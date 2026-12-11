@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://ba6cwmohhngqv"]
+
+[ext_resource type="Script" uid="uid://cpu4lxq0dtvl2" path="res://Lobby.gd" id="1_ll2xe"]
+
+[node name="Lobby" type="Control" unique_id=596767875]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ll2xe")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1552059136]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1057632937]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1188867316]
+layout_mode = 2
+text = "SEQUENCE OFFLINE"
+
+[node name="HostButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1790074567]
+layout_mode = 2
+text = "Host Game (Player 1)"
+
+[node name="JoinButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=2074097482]
+layout_mode = 2
+text = "Join Game (Player 2)"
+
+[node name="StatusLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1841525493]
+layout_mode = 2
+text = "Ready to pair"
+
+[node name="CancelButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1692518125]
+visible = false
+layout_mode = 2
+text = "Cancel"
